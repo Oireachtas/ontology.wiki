@@ -189,17 +189,17 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | oir:private_sponsor                     |
 |                                         |
 | **oir:BillStatus**                        |
-| oir:current                             |
-| oir:lapsed                              |
-| oir:defeated                            |
-| oir:withdrawn                           |
-| oir:rejected_by_referendum              |
-| oir:subject_to_referendum               |
-| oir:awaiting_signature |
-| oir:referred_supr_court |
-| oir:invalid|
-| oir:draft_heads                         |
-| oir:enacted                             |
+| oir:CurrentBill                             |
+| oir:LapsedBill                             |
+| oir:"DefeatedBill                           |
+| oir:WithdrawnBill                           |
+| oir:RejectedAtReferendumBill              |
+| oir:SubjectToReferendumBill               |
+| oir:AwaitingSignatureBill |
+| oir:ReferredToSupremeCtBill |
+| oir:RepugnantToConstitutionBill|
+| oir:DraftBill                         |
+| oir:EnactedBill                             |
 |                                         |
 | **oir:BillStage**                         |
 | oir:first_stage                         |
