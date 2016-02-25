@@ -5,8 +5,8 @@
 
 1. [Introduction](#introduction)
 1. [Bills Ontology](Bills)
-1. [Departments](departments/README.md)
-2. [Members](members/README.md)
+1. [Departments](Departments)
+2. [Members](Members)
 2. [Namespaces](#namespaces)
 
 
