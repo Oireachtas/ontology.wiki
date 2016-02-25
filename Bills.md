@@ -10,7 +10,7 @@ As a legislative document, a Bill is described with the [functional requirements
 
 The Bill as legislative document is also associated with certain metadata about it, such as its sponsor, dates of publication and entry into force (enactment) and the Act it became, if relevant.
 
-![Bill diagram](https://github.com/Oireachtas/ontology/blob/master/bills/bills_conceptual.jpg)
+![Bill diagram](https://github.com/Oireachtas/ontology/blob/master/bills/Bills.jpg)
 
 
 ##### [Bill document URI patterns](#bill-doc-uris)
