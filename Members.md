@@ -69,13 +69,13 @@ For convenience, Members URIs are linked to the relevant DBpedia URI by means of
 
 The image below is an example of how the organisation ontology is used describe periods of Cabinet membership. Periods of membership of the Dáil or Seanad are described using the same method.
 
-![Membership schematic](https://github.com/Oireachtas/ontology/members/BertieTaoiseach.jpg)
 
+![Membership diagram](https://github.com/Oireachtas/ontology/blob/master/members/BertieTaoiseach.jpg)
 #### [Member URI patterns](#member-uri)
 
-http://oireachtas.ie/ie/oireachtas/member/{firstname}-{opt middle name or initial}-{last name}.{D|S}.{xs:date}
+``http://oireachtas.ie/ie/oireachtas/member/{firstname}-{opt middle name or initial}-{last name}.{D|S}.{xs:date}``
 
-member/{firstname}-{opt middle name or initial}-{last name}.{D|S}.{xs:date}/{dail|seanad}/{house number}/{elected|commenced|ended}/{date}
+``member/{firstname}-{opt middle name or initial}-{last name}.{D|S}.{xs:date}/{dail|seanad}/{house number}/{elected|commenced|ended}/{date}``
 
 |class|example URI|Describes|
 |-----|----|----|
