@@ -4,7 +4,7 @@
 *This is a work in progress*
 
 1. [Introduction](#introduction)
-1. [Bills Ontology](bills/README.md)
+1. [Bills Ontology](Bills)
 1. [Departments](departments/README.md)
 2. [Members](members/README.md)
 2. [Namespaces](#namespaces)
