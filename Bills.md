@@ -23,8 +23,8 @@ The following table provides example uses of the pattern:
 
 | Class               | Example Value                         | Describes                                                      |
 |---------------------|---------------------------------------|----------------------------------------------------------------|
-| eli:LegalResource   | ie/oireachtas/bill/2015/44                       | The Bill as a distinct intellectual creation/ as a concept     |
-| eli:LegalExpression | ie/oireachtas/bill/2015/44/eng@initiated         | Bill as initiated, English version                             |
+| oir:BillResource   | ie/oireachtas/bill/2015/44                       | The Bill as a distinct intellectual creation/ as a concept     |
+| oir:BillExpression | ie/oireachtas/bill/2015/44/eng@initiated         | Bill as initiated, English version                             |
 |                     | ie/oireachtas/bill/2015/44/gle@initiated         | Bill as initiated, Irish version                               |
 |                     | ie/oireachtas/bill/2015/44/mul@/dail             | Bill as initiated, multilingual version (eg, referendum Bills) |
 |                     | ie/oireachtas/bill/2015/44/eng@ver_a             | 2nd version of Bill                                            |
@@ -32,7 +32,7 @@ The following table provides example uses of the pattern:
 |                     | ie/oireachtas/bill/2015/44/eng@passed            | Bill as passed by both Houses                                  |
 |                     | ie/oireachtas/bill/2015/44/eng@ver_b/main        | Main component of Bill (ie, the Bill in its entirety)          |
 |                     | ie/oireachtas/bill/2015/44/eng@ver_b/main/part_1 | Part 1 of the Bill                                             |
-| eli:Format          | ie/oireachtas/bill/2015/44/eng@ver_b/main.xml    | Bill in XML (eg, Akoma Ntoso) format                           |
+| oir:BillFormat          | ie/oireachtas/bill/2015/44/eng@ver_b/main.xml    | Bill in XML (eg, Akoma Ntoso) format                           |
 |                     | ie/oireachtas/bill/2015/44/eng@ver_b/main.pdf    | Bill in pdf format                                             |
 |                     | ie/oireachtas/bill/2015/44/eng@ver_b/main.htm    | Bill in html format                                            |
 |                     | ie/oireachtas/bill/2015/44/eng@ver_b/main.odt    | Bill in open office format                                     |
