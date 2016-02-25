@@ -183,11 +183,6 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | oir:refused_introduction                |
 | oir:presented                           |
 |                                         |
-| **oir:BillSource**                        |
-| oir:government                          |
-| oir:private_member                      |
-| oir:private_sponsor                     |
-|                                         |
 | **oir:BillStatus**                        |
 | oir:CurrentBill                             |
 | oir:LapsedBill                             |
