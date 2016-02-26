@@ -66,7 +66,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | Order for Report Stage                                    | ie/oireachtas/bill/2015/44/dail/2_ord                   |
 | Fifth Stage                                               | ie/oireachtas/bill/2015/44/dail/5                       |
 | Financial Resolution(s)                                   | ie/oireachtas/bill/2015/44/dail/motion/finance_res      |
-| Leave to Withdraw (I think always refers to 2nd Stage)    | ie/oireachtas/bill/2015/44/dail/motion/withdraw       |
+| Leave to Withdraw (I think always refers to 2nd Stage)    | ie/oireachtas/bill/2015/44/dail/motion/withdrawn       |
 | Leave to Introduce                                        | ie/oireachtas/bill/2015/44/dail/motion/introduce      |
 | Instruction to committee                                  | ie/oireachtas/bill/2015/44/dail/motion/instruction      |
 | Referral to Select Committee                              | ie/oireachtas/bill/2015/44/dail/motion/referral         |
