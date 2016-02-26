@@ -73,7 +73,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | From the Seanad                                           | ie/oireachtas/bill/2015/44/dail/seanad_amd              |
 | [Seanad Bill amended by the Dáil] Report and Final Stages | ie/oireachtas/bill/2015/44/seanad/dail_amd        |
 | Motion for Earlier Signature                              | ie/oireachtas/bill/2015/44/dail/motion/early            |
-| Motion to Discharge Order for Second Stage                | ie/oireachtas/bill/2015/44/dail/motion/2_ord_withdraw |
+| Motion to Discharge Order for Second Stage                | ie/oireachtas/bill/2015/44/dail/motion/2_ord_withdrawn |
 | Motion to Discharge Committee Stage                       | ie/oireachtas/bill/2015/44/dail/motion/3_withdraw       |
 | Statement for Information of Voters: Motion               | ie/oireachtas/bill/2015/44/dail/motion/ref_info         |
 | Referendum (Ballot Paper) Order 1998: Motion              | ie/oireachtas/bill/2015/44/dail/motion/ref_ballot       |
