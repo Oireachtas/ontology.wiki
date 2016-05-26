@@ -81,12 +81,12 @@ The image below is an example of how the organisation ontology is used describe 
 |-----|----|----|
 |oir:Member|/member/Enda-Kenny.D.1975-11-12|Enda Kenny, an individual who was elected to the Oireachtas.|
 |org:Membership|/member/Enda-Kenny.D.1975-11-12/dail/31|Enda Kenny's membership of the 31st Dáil|
-|time:ProperInterval|/member/Enda-Kenny.D.1975-11-12/dail/31|The period during which Enda Kenny was a Member of the 31st Dáil|
+|time:ProperInterval|/member/Enda-Kenny.D.1975-11-12/dail/31/period|The period during which Enda Kenny was a Member of the 31st Dáil|
 |oir:EventDate|/member/Enda-Kenny.D.1975-11-12/dail/31/elect/2011-02-25|The date of Enda Kenny's election to the 31st Dáil|
 |oir:EventDate|/member/Enda-Kenny.D.1975-11-12/dail/31/start/2011-03-09|The commencement date of Enda Kenny's period of service in the 31st Dáil|
 |oir:EventDate|/member/Enda-Kenny.D.1975-11-12/dail/31/end/2016-02-03|The end date of Enda Kenny's period of service in the 31st Dáil|
 |org:Membership|member/Enda-Kenny.D.1975-11-12/cabinet/dail/31|Enda Kenny's membership of the Government (Cabinet) of the 31st Dáil|
-|time:ProperInterval|/member/Enda-Kenny.D.1975-11-12/cabinet/dail/31|The period during which Enda Kenny was a member of Government of the 31st Dáil|
+|time:ProperInterval|/member/Enda-Kenny.D.1975-11-12/cabinet/dail/31/period|The period during which Enda Kenny was a member of Government of the 31st Dáil|
 
 
 
