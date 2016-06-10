@@ -6,7 +6,7 @@ In this ontology, Bills are described as ``legislative documents`` and as ``jour
 
 #### [Bills as legislative documents](#bill-legislative-document)
 
-As a legislative document, a Bill is described with the [functional requirements for bibliographic records (FRBR)](http://www.loc.gov/cds/downloads/FRBR.PDF) entity-relationship model used by both CEN-Metalex and ELI. In this model, a Bill is created as an individual intellectual work  (``eli:LegislativeResource``) and expressed as a series of versions during its lifecycle (``eli:LegalExpression``) which are manifested in a physical form, such as a PDF or XML file (``eli:LegalExpression``).
+As a legislative document, a Bill is described with the [functional requirements for bibliographic records (FRBR)](http://www.loc.gov/cds/downloads/FRBR.PDF) entity-relationship model used by both CEN-Metalex and ELI. In this model, a Bill is created as an individual intellectual work  (``eli:LegislativeResource``) and expressed as a series of versions during its lifecycle (``eli:LegalExpression``) which are manifested in a physical form, such as a PDF or XML file (``eli:LegalManifestation``).
 
 The Bill as legislative document is also associated with certain metadata about it, such as its sponsor, dates of publication and entry into force (enactment) and the Act it became, if relevant.
 
