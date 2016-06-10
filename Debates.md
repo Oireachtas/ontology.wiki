@@ -33,14 +33,14 @@ XML files comprise two sections, `akn:meta`, which contains metadata for the deb
 
 
 
-|FRBR|Describes|
-|-|-|
-|FRBRWork/FRBRthis|Work (master) URI for debate|
-|FRBRWork/FRBRdate|Date of debate|
-|FBRWork/FRBRauthor|URI for house or committee holding debate in Oireachtas namespace|
+|  FRBR  |  Describes  |
+|----------|---------|
+| FRBRWork/FRBRthis |  Work (master) URI for debate |
+| FRBRWork/FRBRdate |Date of debate |
+| FBRWork/FRBRauthor | URI for house or committee holding debate in Oireachtas namespace |
 
-|Voting|Describes|
-|-|-|
+| Voting | Describes |
+|------|----------|
 |analysis/parliamentary/voting|Summary information on divisions (votes)|
 |voting/@eId|Internally unique id, begins with `vote_`|
 |voting/@href|eId in which proposal was put|
@@ -54,7 +54,7 @@ XML files comprise two sections, `akn:meta`, which contains metadata for the deb
 
 
 |References|Describes|
-|-|-|
+|-----------|-----------------|
 |meta/references|Mapping to external entities (TLC entities)|
 |references/TLCConcept|A class in the Oireachtas ontology|
 |references/TLCEvent|An instance of OIR:BillEvent class|
@@ -67,10 +67,23 @@ XML files comprise two sections, `akn:meta`, which contains metadata for the deb
 
 #### Debate Body
 
-The body of the debate is described in a hierarchical structure whereby individual debates on a particular date are structured as `akn:debateSection` elements, in which are recorded the contributions and procedural formalities that took place during the debate.
+The body of the debate is described in a hierarchical structure whereby individual debates on a particular date are structured as `debateSection` elements, in which are recorded the contributions and procedural formalities that took place during the debate.
 
-Each `akn:debateSection`
+A `debateSection` refers to a debate if its `name` attribute is `debate`, `question` or `questions`. A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` or `nil` . A debateSection with a `name` value of `prelude` contains the prelude to a day's debate (including the attendance list (`rollCall`) in the case of committees).
 
-|Akoma Ntoso|Oir Ontology|Example URI|
-|-|-|-|
-|akn:debate|oir:DebateRecord|
+|Akoma Ntoso|Describes|
+|----------|-------|-------------|
+|debate|The debate on a specific date in a named house or committee|
+|debateBody/debateSection|A debate on a specific topic|
+|debateSection/@eId|Internally unique identifier, begins with `dbsect_`|
+|debateSection/@refersTo|For debates on Bills, refers to OIR:BillEvent or OIR:BillResource|
+|debateSection/@name|One of `debate`, `question`, `questions`|
+|debateSection/heading|The heading for the debate|
+|  |  |
+|debateSection/speech|A contribution by a Member or a witness|
+|speech/@eId|Internally unique, begins with "spk_"|
+|speech/@by|Reference to TLCPerson eId for speaker|
+|speech/@as|Optional - refers to TLCRole for speaker role, eg, Taoiseach|
+|speech/from|The handle for a speaker as published|
+|  |  |
+|speech/p|A paragraph in a speech, containing text of the speech|
