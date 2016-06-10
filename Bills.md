@@ -47,7 +47,6 @@ The URI pattern for Bill events is as follows:
 
     http://oireachtas.ie/ie/oireachtas/bill/{year}/{order number}/{house}/{event context}/{event topic}
 
-These URI patterns can be distinguished from version URIs because name of House will be in place of language/version element
 
 The following table lists the label and skos:conceptScheme vocabulary for Bill in events along with example URIs (to add concept scheme vocabulary):
 
