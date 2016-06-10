@@ -66,7 +66,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | Order for Report Stage                                    | ie/oireachtas/bill/2015/44/dail/2_ord                   |
 | Fifth Stage                                               | ie/oireachtas/bill/2015/44/dail/5                       |
 | Financial Resolution(s)                                   | ie/oireachtas/bill/2015/44/dail/motion/finance_res      |
-| Leave to Withdraw (I think always refers to 2nd Stage)    | ie/oireachtas/bill/2015/44/dail/motion/withdrawn       |
+| Leave to Withdraw   | ie/oireachtas/bill/2015/44/dail/motion/withdrawn       |
 | Leave to Introduce                                        | ie/oireachtas/bill/2015/44/dail/motion/introduce      |
 | Instruction to committee                                  | ie/oireachtas/bill/2015/44/dail/motion/instruction      |
 | Referral to Select Committee                              | ie/oireachtas/bill/2015/44/dail/motion/referral         |
@@ -77,7 +77,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | Motion to Discharge Committee Stage                       | ie/oireachtas/bill/2015/44/dail/motion/3_withdraw       |
 | Statement for Information of Voters: Motion               | ie/oireachtas/bill/2015/44/dail/motion/ref_info         |
 | Referendum (Ballot Paper) Order 1998: Motion              | ie/oireachtas/bill/2015/44/dail/motion/ref_ballot       |
-| Motion to Recommit (is this always on Report?)            | ie/oireachtas/bill/2015/44/dail/motion/recommit         |
+| Motion to Recommit           | ie/oireachtas/bill/2015/44/dail/motion/recommit         |
 | Restoration of Bill                                       | ie/oireachtas/bill/2015/44/dail/motion/restore          |
 | Bill amendment                                            | ie/oireachtas/bill/2015/44/dail/3/amd_1                 |
 | Bill recommendation (Seanad)                              | ie/oireachtas/bill/2015/44/seanad/3/rec_1               |
