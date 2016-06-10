@@ -1,6 +1,6 @@
 ## [Debates](#debates)
 
-The Official Report of Debates of the Dáil and Seanad (or debates for short), is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and their mapping to the Oireachtas ontology are set out below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more information.
+The Official Report of Debates of the Dáil and Seanad (or debates for short), is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and, where relevant, their mapping to the Oireachtas ontology are set out briefely below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more complete documentation.
 
 
 ### Debate URIs
@@ -69,7 +69,8 @@ XML files comprise two sections, `akn:meta`, which contains metadata for the deb
 
 The body of the debate is described in a hierarchical structure whereby individual debates on a particular date are structured as `debateSection` elements, in which are recorded the contributions and procedural formalities that took place during the debate.
 
-A `debateSection` refers to a debate if its `name` attribute is `debate`, `question` or `questions`. A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` or `nil` . A debateSection with a `name` value of `prelude` contains the prelude to a day's debate (including the attendance list (`rollCall`) in the case of committees).
+A `debateSection` refers to a debate if its `name` attribute is `debate`, `questions`, `privateNoticeQuestion` or `writtenAnswers`. A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` or `nil` . A debateSection with a `name` value of `prelude` contains the prelude to a day's debate (including the attendance list (`rollCall`) in the case of committees). A
+
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -79,11 +80,29 @@ A `debateSection` refers to a debate if its `name` attribute is `debate`, `quest
 |debateSection/@refersTo|For debates on Bills, refers to OIR:BillEvent or OIR:BillResource|
 |debateSection/@name|One of `debate`, `question`, `questions`|
 |debateSection/heading|The heading for the debate|
+| | |
+|heading/recordedTime|Inline element containing xsd:dateTime|
 |  |  |
+|debateSection/summary|Summaries of procedural or other incidents|
+|summary@eId|Internally unique, starts with "sum_"|
+|summary/@title|Used where summary refers to a vote outcome or TLCEvent (to do: summary vocab)|
+|summary/@class|Style markup - either center or indent_{n}|
+|summary/i, summary/b, summary\u| italicise, bold and underline, respectively|
+| | |
+|summary/entity|Inline element referring to OIR:BillEvent where this is subject of summary|
+|entity/@refersTo|Internal reference to TLCEvent/@eId|
+|entity/@name|Type of entity (to do: entity vocab)|
+| | |
 |debateSection/speech|A contribution by a Member or a witness|
 |speech/@eId|Internally unique, begins with "spk_"|
 |speech/@by|Reference to TLCPerson eId for speaker|
 |speech/@as|Optional - refers to TLCRole for speaker role, eg, Taoiseach|
 |speech/from|The handle for a speaker as published|
 |  |  |
+|from/recordedTime|Inline element containing xsd:dateTime|
+|  |  |
 |speech/p|A paragraph in a speech, containing text of the speech|
+|p/@eId|Internally unique identifier, starts with `para_`|
+|p/@class|Style markup - either center or indent_{n}|
+|p/i, p/b, p/u| italicise, bold and underline, respectively|
+|p/entity|Same as summary/entity|
