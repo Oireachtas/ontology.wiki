@@ -21,7 +21,9 @@ http://oireachtas.ie/ie/ontology/debateRecord/committee_of_public_accounts/2014-
 The version of Akoma Ntoso used is:
 
  ```
- http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/part1-vocabulary/akn-core-v1.0-csprd01-part1-vocabulary.html ```
+ http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/part1-vocabulary/akn-core-v1.0-csprd01-part1-vocabulary.html
+ ```
+
 
 Debates are published in Akoma Ntoso XML using the ``debate`` subschema. Master XML files contains the debates in the Seanad, Dáil or Committee for a specified date.
 
