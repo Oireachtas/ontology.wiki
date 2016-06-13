@@ -6,17 +6,7 @@ The textual representations of debates are transcribed and lightly edited for th
 
 
 
-### Debate URIs
 
-```
-http://oireachtas.ie/ie/ontology/debateRecord/{house}/{date}/{sub-part eId}
-```
-Where `house` is `dail, `seanad` or lowercase committee name, with spaces replaced by underscores. Date is the date of debate. The eId is the internally unique (ie, unique for that date) identifier for a sub-element of the debate file.
-
-```
-http://oireachtas.ie/ie/ontology/debateRecord/dail/2015-07-02/dbsect_3
-http://oireachtas.ie/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03
-```
 
 
 ### Akoma Ntoso
@@ -45,14 +35,88 @@ Akoma Ntoso uses the FRBR ontology to describe document life cycles. For debates
 
 | Akoma Ntoso| Oireachtas ontology| Describes|
 |----------|---------|--------|
-| FRBRWork | RDA:Work |
+| FRBRWork | RDA:Work | A debate as a distinct (collective) intellectual creation |
+| FRBRExpression | RDA:Expression | Representation of a debate as text, video or audio |
+| FRBRManifestation | RDA:Manifestation | The physical embodiment of a debate in electronic or other form|
 
+
+FRBR attributes in debates XML are as follows:
 
 |  FRBR  |  Describes  |
 |----------|---------|
-| FRBRWork/FRBRthis |  Work (master) URI for debate |
-| FRBRWork/FRBRdate |Date of debate |
-| FBRWork/FRBRauthor | URI for house or committee holding debate in Oireachtas namespace |
+| identification/FRBRWork| FRBR Work elements|
+| identification/FRBRExpression| FRBR Expression elements |
+| identification/FRBRManifestation| FRBR Manifestation elements |
+| FRBRuri/@value |  Work (master) IRI for debate document |
+| FRBRthis/@value| IRI for specific component of document, if retrieved as fraction of document |
+| FRBRWork/FRBRdate/@date |Date debate was held |
+| FBRWork/FRBRauthor/@href | URI for house or committee holding debate in Oireachtas namespace |
+
+
+##### FRBR IRIs
+
+The IRIs identifying FRBR elements follow the Akoma Ntoso naming convention. Currently, only the features described below are used.
+
+FRBRWork IRIs take the following pattern:
+
+For `FRBRWork/FRBRuri/@value`:
+
+```
+http://oireachtas.ie/akn/ie/ontology/debateRecord/{house}/{date}
+
+
+http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03
+```
+
+For `FRBRWork/FRBRthis/@value`
+
+```
+http://oireachtas.ie/akn/ie/ontology/debateRecord/{house}/{date}/{main or optional sub-part eId}
+
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/dbsect_3
+```
+
+Where `house` is `dail, `seanad` or lowercase committee name, with spaces replaced by underscores. Date is the date of debate. The eId is the internally unique (ie, unique for that date) identifier for a sub-element of the debate file. If the entire document is being retrieved, rather than a sub-component, it is identified as `main`, eg:
+
+```
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/main
+```
+
+
+FRBRExpression IRIs extend FRBRWork IRIs with the following pattern:
+
+
+- For `FRBRExpression/FRBRuri/@value`:
+
+
+```
+<FRBRWork-URI>/{lang}
+http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03/mul
+```
+
+- For `FRBRExpression/FRBRthis/@value`:
+
+
+```
+<FRBRWork-URI>/{lang}/{main or optional sub-part eId}
+http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03/mul/dbsect_3
+```
+
+Where {lang} is language used to transcribe the debate in a three letter code corresponding to ISO 639-2 alpha-3. The main codes used are as follows (as it is usually not possible to determine where Irish is spoken in a debate, the most common identifier `mul`):
+
+| Code | Describes |
+|----|----|
+| mul | Multiple languages |
+| eng | English |
+| gle | Irish |
+
+
+FRBRManifestation IRIs extend FRBRExpression IRIs by the addition of the relevant file format.
+
+```
+<FRBRWork-URI>/{lang}/main.xml
+http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03/mul/main.xml
+```
 
 | Voting | Describes |
 |------|----------|

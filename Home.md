@@ -102,3 +102,4 @@ Some things within the ontology cannot be categorised neatly in to one category.
 | oir     | http://oireachtas.ie/ontology#                            |
 | iana    | http://www.iana.org/assignments/media-types/              |
 | metalex | http://www.metalex.eu/metalex/2008-05-02#                 |
+| rda     | http://www.rdaregistry.info/Elements/c/                   |
