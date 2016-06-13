@@ -134,7 +134,7 @@ http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2
 |count/@value|Count of votes cast in category|
 |count/@qty|refers to eId in which vote count is recorded|
 
-** Issues **
+**Issues**
 
 It was not always possible to capture the value for `voting/@outcome` from the debate text. In such cases, the value is '#??'
 
@@ -151,6 +151,6 @@ It was not always possible to capture the value for `voting/@outcome` from the d
 |references/*/@href|entity URI as Oireachtas namespace|
 |references/*/@showAs|Human readable label of entity|
 
-** Issues **
+**Issues**
 
 It has not always been possible to correctly identify the OIR:BillEvent of a debate about a Bill. In these cases, the Bill itself (OIR:BillResource) is referenced where it can be identified. While the correct Top Level Class for an OIR:BillResource is TLCReference, they are instead included as TLCEvent

@@ -52,7 +52,7 @@ A `debateSection` refers to a [division or vote](#division) if its `name` attrib
 |debateSection/@refersTo|For debates on Bills, links to TLCEvent reference to OIR:BillEvent or OIR:BillResource|
 |debateSection/@name|Type of debateSection, see above.|
 
-** Issues **
+**Issues**
 
 Due to the way the XML was originally generated, sometimes debate sections contain only a `heading` and no other children. This is most evident in bilingual debates, where the Irish language heading precedes the English language heading - here the first debate section contains only the Irish heading and the actual debate is in the second debate section.
 
@@ -65,7 +65,7 @@ The `Heading` element contains the text for the name of the debate. It is usuall
 |debateSection/heading|The heading for the debate|
 |heading/recordedTime/@time|Inline element containing xsd:dateTime accurate within ten minutes|
 
-** Issues **
+**Issues**
 
 There is a problem with duplicate headings in earlier debates (until around the 1980s) which occurred when the historic debates were originally digitised. Headings are copied into the start of subsequent headings. This problem is not easy to solve because of the difficulty in differentiating between intentional and accidental duplicates.
 
@@ -86,7 +86,7 @@ In addition to formatting elements, the following inline elements occur:
 
 - `p` and `summary` elements may contain `img`, with an attribute of `src` that currently points to same a relative file location recorded in the original XML.
 
-** Issues **
+**Issues**
 Fix `src` URI reference with a URI reference for image files - tentatively: `
 
 ```
@@ -139,7 +139,7 @@ An oral contribution from a Member, a witness to a committee or, on occasion, a 
 |  |  |
 |speech/p|A paragraph in a speech, containing text of the speech|
 
-** Issues **
+**Issues**
 
 1. In earlier debates the `speech\@by` field sometimes does identify the speaker. In such cases, the value for the attribute is recorded as "#"
 2. In some cases `from` text identifying the speaker spills over into the following `p` element.
