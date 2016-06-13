@@ -3,18 +3,8 @@
 1. [FRBR Metadata](#frbr-metadata)
 2. [Voting Metadata](#voting-metadata)
 3. [TLC Metadata](#top-level-class-metadata)
-4. [Debate Body](#debate-body)
-5. [Preface](#debate-preface)
-6. [Debate Sections](#debate-section)
-7. [Headings](#heading)
-8. [Summary](#summary)
-9. [Questions and Answers](#questions-and-answers)
-10. [Speeches](#speech)
-11. [Paragraph](#paragraph)
-12. [Entity](#entity)
-13. [Table](#table)
-14. [Division](#division)
-15. [Roll Call](#roll-call)
+4. [Debate Body](Debates-body#debate-body)
+
 
 Debates refer to the oral deliberations held by Members of the Oireachtas in the Dáil, Seanad or a committee of one of the Houses. For the most part debates are held in public session but committee debates may be private. Public debates are recorded on video and audio, as well as reported, or transcribed, in text form. While this page deals mainly with an ontology for textual representations of debates, the metadata elements of the ontology are applicable to multi-media formats also.
 
@@ -144,6 +134,9 @@ http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2
 |count/@value|Count of votes cast in category|
 |count/@qty|refers to eId in which vote count is recorded|
 
+** Issues **
+
+It was not always possible to capture the value for `voting/@outcome` from the debate text. In such cases, the value is '#??'
 
 ### Top Level Class Metadata
 
@@ -151,110 +144,13 @@ http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2
 |-----------|-----------------|
 |meta/references|Mapping to external entities (TLC entities)|
 |references/TLCConcept|A class in the Oireachtas ontology|
-|references/TLCEvent|An instance of OIR:BillEvent class|
-|references/TLCPerson|An instance of OIR:Member class|
+|references/TLCEvent|An instance of [OIR:BillEvent](Bills) class|
+|references/TLCPerson|An instance of [OIR:Member](Members) class|
 |references/TLCRole|An instance of OIR:Role class|
 |references/*/@eId|Internally unique identifier of entity|
 |references/*/@href|entity URI as Oireachtas namespace|
 |references/*/@showAs|Human readable label of entity|
 
+** Issues **
 
-
-## Debate Body
-
-The body of the debate is described in a hierarchical structure with a preface followed by individual debates on a particular date structured as `debateSection` elements, recording the contributions and procedural formalities that took place during the debate.
-
-### Debate Preface
-
-The preface section presents human readable information relating to the title, author, status and generative date of the debate, contained in a series of `block` elements, as follows:
-
-| block | Describes |
-|-----|-----|
-|block[@name='title_ga']/docTitle| Irish title of document |
-|block[@name='title_en']/docTitle| English title of document |
-|block[@name='proponent_en (ga)']/docProponent| Creator of document, in English (Irish)
-|block[@name='status_en(ga)']/docStatus| Status of document, in English (Irish)|
-|block[@name='date_en(ga)']/docDate| Generative date of document, in English (Irish)|
-
-### Debate Section
-
-A `debateSection` contains a debate if its `name` attribute is "prelude", "debate", "questions", "privateNoticeQuestion" or `writtenAnswers`.  The children of a `debateSection` are:
-
-- [speech](speech)
-- [summary](summary)
-- [debateSection](vote) if its `name` attribute is "division"
-- [table](table)
-- [rollCall](rollCall)
-- [question](question)
-- [answer](question)
-- A nested debateSection containing a debate.
-
-A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` or `nil` . A debateSection with a `name` value of `prelude` contains the prelude to a day's debate (including the attendance list (`rollCall`) in the case of committees). A
-
-
-|Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|debate|The debate on a specific date in a named house or committee|
-|debateBody/debateSection|A debate on a specific topic|
-|debateSection/@eId|Internally unique identifier, begins with `dbsect_`|
-|debateSection/@refersTo|For debates on Bills, refers to OIR:BillEvent or OIR:BillResource|
-|debateSection/@name|One of `debate`, `question`, `questions`|
-
-### Heading
-
-|Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|debateSection/heading|The heading for the debate|
-|heading/recordedTime|Inline element containing xsd:dateTime|
-
-
-### Summary
-
-|Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|debateSection/summary|Summaries of procedural or other incidents|
-|summary@eId|Internally unique, starts with "sum_"|
-|summary/@title|Used where summary refers to a vote outcome or TLCEvent (to do: summary vocab)|
-|summary/@class|Style markup - either center or indent_{n}|
-|summary/i, summary/b, summary/u| italicise, bold and underline, respectively|
-
-### Questions and Answers
-
-
-### Speech
-
-|Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|debateSection/speech|A contribution by a Member or a witness|
-|speech/@eId|Internally unique, begins with "spk_"|
-|speech/@by|Reference to TLCPerson eId for speaker|
-|speech/@as|Optional - refers to TLCRole for speaker role, eg, Taoiseach|
-|speech/from|The handle for a speaker as published|
-|  |  |
-|from/recordedTime|Inline element containing xsd:dateTime|
-|  |  |
-|speech/p|A paragraph in a speech, containing text of the speech|
-
-### Paragraph
-
-|Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|p/@eId|Internally unique identifier, starts with `para_`|
-|p/@class|Style markup - either center or indent_{n}|
-|p/i, p/b, p/u| italicise, bold and underline, respectively|
-
-
-### Entity
-
-|Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|summary/entity|Inline element referring to OIR:BillEvent where this is subject of summary|
-|p/entity|Inline element referring to OIR:BillEvent where this is subject of paragraph|
-|entity/@refersTo|Internal reference to TLCEvent/@eId|
-|entity/@name|Type of entity (to do: entity vocab)|
-
-### Table
-
-### Division
-
-### Roll Call
+It has not always been possible to correctly identify the OIR:BillEvent of a debate about a Bill. In these cases, the Bill itself (OIR:BillResource) is referenced where it can be identified. While the correct Top Level Class for an OIR:BillResource is TLCReference, they are instead included as TLCEvent
