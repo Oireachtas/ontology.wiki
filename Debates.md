@@ -1,27 +1,24 @@
 # [Debates](#debates)
 
-1. [FRBR Metadata](frbr)
-2. [Voting Metadata](voting)
-3. [TLC Metadata](tlc)
-4. [Debate Body](debate-body)
-5. [Preface](debate-preface)
-6. [Debate Sections](debate-sections)
-7. [Headings](heading)
-8. [Summary](summary)
-9. [Questions and Answers](questions)
-10. [Speeches](speech)
-11. [Paragraphs](paragraphs)
-12. [Entity](entity)
-13. [Table](table)
-14. [Division](division)
-15. [Roll Call](roll-call)
+1. [FRBR Metadata](#frbr-metadata)
+2. [Voting Metadata](#voting-metadata)
+3. [TLC Metadata](#top-level-class-metadata)
+4. [Debate Body](#debate-body)
+5. [Preface](#debate-preface)
+6. [Debate Sections](#debate-section)
+7. [Headings](#heading)
+8. [Summary](#summary)
+9. [Questions and Answers](#questions-and-answers)
+10. [Speeches](#speech)
+11. [Paragraph](#paragraph)
+12. [Entity](#entity)
+13. [Table](#table)
+14. [Division](#division)
+15. [Roll Call](#roll-call)
 
 Debates refer to the oral deliberations held by Members of the Oireachtas in the Dáil, Seanad or a committee of one of the Houses. For the most part debates are held in public session but committee debates may be private. Public debates are recorded on video and audio, as well as reported, or transcribed, in text form. While this page deals mainly with an ontology for textual representations of debates, the metadata elements of the ontology are applicable to multi-media formats also.
 
 The textual representations of debates are transcribed and lightly edited for the Official Report of Debates of the Dáil and Seanad (or `report` for short). The report is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and, where relevant, their mapping to the Oireachtas ontology are set out below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more complete documentation.
-
-
-
 
 
 
@@ -39,13 +36,13 @@ Debates are published in Akoma Ntoso XML using the ``debate`` subschema. Master 
 XML files comprise two sections, `akn:meta`, which contains metadata for the debate, and `akn:debateBody`, which contains the text of the debate.
 
 
-### [Metadata](#metadata)
+### Metadata
 
 **Note on path element descriptions**
 
 In the following tables, element paths are denoted as `parent/child`. For brevity, only the immediate parent of an element is shown. Attributes are denoted by an `@` symbol.
 
-### [FRBR metadata](#frbr)
+### FRBR metadata
 
 Akoma Ntoso uses the FRBR ontology to describe document life cycles. For debates XML, the FRBR lifecycle comprises `FRBRWork`, `FRBRExpression` and `FRBRManifestation`. These map to the Oireachtas ontology as follows:
 
@@ -132,7 +129,7 @@ FRBRManifestation IRIs extend FRBRExpression IRIs by the addition of the relevan
 http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03/mul/main.xml
 ```
 
-### [Voting metadata](#voting)
+### Voting metadata
 
 | Voting | Describes |
 |------|----------|
@@ -148,7 +145,7 @@ http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2
 |count/@qty|refers to eId in which vote count is recorded|
 
 
-### [Top Level Class Metadata](tlc)
+### Top Level Class Metadata
 
 |References|Describes|
 |-----------|-----------------|
@@ -163,11 +160,11 @@ http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2
 
 
 
-## [Debate Body](#debate-body)
+## Debate Body
 
 The body of the debate is described in a hierarchical structure with a preface followed by individual debates on a particular date structured as `debateSection` elements, recording the contributions and procedural formalities that took place during the debate.
 
-### [Debate Preface](#debate-preface)
+### Debate Preface
 
 The preface section presents human readable information relating to the title, author, status and generative date of the debate, contained in a series of `block` elements, as follows:
 
@@ -179,7 +176,7 @@ The preface section presents human readable information relating to the title, a
 |block[@name='status_en(ga)']/docStatus| Status of document, in English (Irish)|
 |block[@name='date_en(ga)']/docDate| Generative date of document, in English (Irish)|
 
-### [Debate Sections](#debate-sections)
+### Debate Section
 
 A `debateSection` contains a debate if its `name` attribute is "prelude", "debate", "questions", "privateNoticeQuestion" or `writtenAnswers`.  The children of a `debateSection` are:
 
@@ -188,8 +185,8 @@ A `debateSection` contains a debate if its `name` attribute is "prelude", "debat
 - [debateSection](vote) if its `name` attribute is "division"
 - [table](table)
 - [rollCall](rollCall)
-- [question](question-answer)
-- [answer](question-answer)
+- [question](question)
+- [answer](question)
 - A nested debateSection containing a debate.
 
 A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` or `nil` . A debateSection with a `name` value of `prelude` contains the prelude to a day's debate (including the attendance list (`rollCall`) in the case of committees). A
@@ -203,7 +200,7 @@ A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` 
 |debateSection/@refersTo|For debates on Bills, refers to OIR:BillEvent or OIR:BillResource|
 |debateSection/@name|One of `debate`, `question`, `questions`|
 
-### [Heading](#heading)
+### Heading
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -211,7 +208,7 @@ A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` 
 |heading/recordedTime|Inline element containing xsd:dateTime|
 
 
-### [Summary](#headings)
+### Summary
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -221,10 +218,10 @@ A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` 
 |summary/@class|Style markup - either center or indent_{n}|
 |summary/i, summary/b, summary/u| italicise, bold and underline, respectively|
 
-### [Questions and Answers](#questions)
+### Questions and Answers
 
 
-### [Speech](#speech)
+### Speech
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -238,7 +235,7 @@ A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` 
 |  |  |
 |speech/p|A paragraph in a speech, containing text of the speech|
 
-### [Paragraph](#para)
+### Paragraph
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -247,7 +244,7 @@ A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` 
 |p/i, p/b, p/u| italicise, bold and underline, respectively|
 
 
-### [Entity](#entity)
+### Entity
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -256,8 +253,8 @@ A `debateSection` refers to a division (vote) if its `name` is `division`, `ta` 
 |entity/@refersTo|Internal reference to TLCEvent/@eId|
 |entity/@name|Type of entity (to do: entity vocab)|
 
-### [Table](#table)
+### Table
 
-### [Division](#division)
+### Division
 
-### [Roll Call](#roll-call)
+### Roll Call
