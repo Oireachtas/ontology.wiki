@@ -36,7 +36,8 @@ For ministerial or Cabinet roles:
 http://oireachtas.ie/ie/oireachtas/role/head_of_state/president
 http://oireachtas.ie/ie/oireachtas/role/head_of_government/taoiseach
 http://oireachtas.ie/ie/oireachtas/role/deputy_head_of_government/tanaiste
-http://oireachtas.ie/ie/oireachtas/role/head_of_government/president_of_the_executive_council```
+http://oireachtas.ie/ie/oireachtas/role/head_of_government/president_of_the_executive_council
+```
 
 ```
 http://oireachtas.ie/ie/oireachtas/role/secretary/{specific title}
@@ -57,13 +58,15 @@ Where a Departmental function is a phrase rather than a single
 
 ```
 http://oireachtas.ie/ie/oireachtas/department/{department specific name}
-http://oireachtas.ie/ie/oireachtas/department/transport__tourism__sport```
+http://oireachtas.ie/ie/oireachtas/department/transport__tourism__sport
+```
 
 For departmental functions or areas:
 
 ```
 http://oireachtas.ie/ie/oireachtas/department/function/{function}/{SI date}
-http://oireachtas.ie/ie/oireachtas/department/function/transport/2011-03-29```
+http://oireachtas.ie/ie/oireachtas/department/function/transport/2011-03-29
+```
 
 
 The Statutory Instrument date (SI) is either the date of the SI published under the 1930 Act or the appointment date in the case of SIs for other Ministers and Secretaries Acts.
