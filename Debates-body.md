@@ -117,7 +117,8 @@ A `summary` may also contain a description of events that were not directly attr
 |----------|-------|-------------|
 |debateSection/summary|Summaries of procedural or other incidents|
 |summary@eId|Internally unique, starts with "sum_"|
-|summary/@title|Used where summary refers to a vote outcome or TLCEvent (to do: summary vocab)|
+|summary/@title|Used where summary refers to a vote outcome or TLCEvent, the type of action described (to do: summary vocab)|
+|summary/@refersTo | reference to TLCClass/@eId where summary/@title='decision'|
 |summary/@class|Style markup - either center or indent_{n}|
 |summary/i, summary/b, summary/u| italicise, bold and underline, respectively|
 
@@ -173,16 +174,41 @@ See [Parliamentary Questions](ordering-business#parliamentary-questions) for fur
 
 ### Entity
 
+Currently the `entity` element inserts references to the relevant TLCEvent eId for amendments to Bills and Bill sections; or else internal references from the outcome of a question to the element of the debate in which a question was proposed or put.
+
+For example:
+
+```xml
+<summary eId="sum_8">
+  Question put: "That the Bill be now read a Second Time."
+</summary>
+...
+<summary title="decision" refersTo="#lost" eId="sum_11">
+  Question put and declared lost
+  <entity name="reference" refersTo="#sum_8"/>
+</summary>
+```
+
+```xml
+<p eId="para_1330">
+  I move amendment No. 1:
+  <entity name="amendment" refersTo="#bill.2014.86.dail.4.amd_1"/>
+</p>
+...
+<summary title="decision" refersTo="#agreed" eId="sum_46">
+  <entity name="amendment" refersTo="#bill.2014.86.dail.4.amd_1.agreed"/>
+</summary>
+```
+
+
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
-|summary/entity|Inline element referring to OIR:BillEvent where this is subject of summary|
-|p/entity|Inline element referring to OIR:BillEvent where this is subject of paragraph|
 |entity/@refersTo|Internal reference to TLCEvent/@eId|
-|entity/@name|Type of entity (to do: entity vocab)|
+|entity/@name|Type of entity, either "reference" or "amendment"|
 
 ### Table
 
-A table could be the child of `debateSection`, `speech`, `rollCall` or `answer`
+A table may be the child of `debateSection`, `speech`, `rollCall` or `answer`.
 
 |Akoma Ntoso|Describes|
 |----------|-------|-------------|
@@ -193,5 +219,52 @@ A table could be the child of `debateSection`, `speech`, `rollCall` or `answer`
 
 
 ### Division
+
+A division is contained in a `debateSection` element with the `name` attribute of "division". Divisions usually have a consistent format, as in the following example, although the first summary tag may precede the division `debateSection` in older debates.
+
+Example division:
+
+```xml
+<debateSection name="division" eId="dbsect_16">
+  <summary eId="sum_4">
+    Question put:
+    <entity name="reference" refersTo="#para_174"/>
+  </summary>
+  <summary title="division" eId="sum_5">
+    The Dáil divided: Tá,
+    <quantity refersTo="#ta" eId="qty_1" normalized="63">63</quantity>
+    ; Níl,
+    <quantity refersTo="#nil" eId="qty_2" normalized="37">37</quantity>
+    .
+  </summary>
+  <debateSection name="ta" eId="dbsect_17">
+    <p eId="para_178">Tá</p>
+    <p eId="para_179">
+      <person refersTo="#JamesBannon">Bannon, James</person>
+    </p>
+    ...
+  </debateSection>
+  <debateSection name="nil" eId="dbsect_18">
+    <p eId="para_242">Níl</p>
+    <p eId="para_243">
+      <person refersTo="#BobbyAylward">Aylward, Bobby</person>
+    </p>
+  </debateSection>
+  <summary title="tellers" eId="sum_6">Tá...Níl...</summary>
+  <summary title="decision" refersTo="#carried" eId="sum_7">
+    Question declared carried.
+    <entity name="reference" refersTo="dbsect_15"/>
+  </summary>
+</debateSection>
+```
+
+|Akoma Ntoso|Describes|
+|----------|-------|-------------|
+|
+
+
+**Issues**
+
+As can be seen in the final entity reference, it was not always possible to identify the element eId containing the question. In such cases the reference defaults to the `debateSection` containing the debate. Results were more accurate for Bill amendments and sections than for general questions.
 
 ### Roll Call
