@@ -28,7 +28,8 @@ minister_state/social__protection
 For posts:
 
 ```
-http://oireachtas.ie/ie/oireachtas/post/minister/{specific title}```
+http://oireachtas.ie/ie/oireachtas/post/minister/{specific title}
+```
 
 For ministerial or Cabinet roles:
 
@@ -37,20 +38,18 @@ http://oireachtas.ie/ie/oireachtas/role/head_of_state/president
 http://oireachtas.ie/ie/oireachtas/role/head_of_government/taoiseach
 http://oireachtas.ie/ie/oireachtas/role/deputy_head_of_government/tanaiste
 http://oireachtas.ie/ie/oireachtas/role/head_of_government/president_of_the_executive_council
-```
 
-```
+
 http://oireachtas.ie/ie/oireachtas/role/secretary/{specific title}
 http://oireachtas.ie/ie/oireachtas/role/minister/{specific title}
-```
 
-```
+
 http://oireachtas.ie/ie/oireachtas/role/minister/without_portfolio
-```
 
-```
+
 http://oireachtas.ie/ie/oireachtas/role/minister_state/{specific title}
-http://oireachtas.ie/ie/oireachtas/role/director/{specific title}```
+http://oireachtas.ie/ie/oireachtas/role/director/{specific title}
+```
 
 
 Where a Departmental function is a phrase rather than a single
