@@ -7,8 +7,8 @@
 1. [Bills Ontology](Bills)
 1. [Departments](Departments)
 2. [Members](Members)
-3. [Debates](debates)
-2. [Namespaces](#namespaces)
+3. [Debates](Debates)
+2. [Namespaces](namespaces)
 
 
 ### Introduction
