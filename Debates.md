@@ -1,6 +1,9 @@
 ## [Debates](#debates)
 
-The Official Report of Debates of the Dáil and Seanad (or debates for short), is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and, where relevant, their mapping to the Oireachtas ontology are set out below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more complete documentation.
+Debates refer to the oral deliberations held by Members of the Oireachtas in the Dáil, Seanad or a committee of one of the Houses. For the most part debates are held in public session but committee debates may be private. Public debates are recorded on video and audio, as well as reported, or transcribed, in text form. While this page deals mainly with an ontology for textual representations of debates, the metadata elements of the ontology are applicable to multi-media formats also.
+
+The textual representations of debates are transcribed and lightly edited for the Official Report of Debates of the Dáil and Seanad (or `report` for short). The report is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and, where relevant, their mapping to the Oireachtas ontology are set out below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more complete documentation.
+
 
 
 ### Debate URIs
@@ -8,7 +11,7 @@ The Official Report of Debates of the Dáil and Seanad (or debates for short), i
 ```
 http://oireachtas.ie/ie/ontology/debateRecord/{house}/{date}/{sub-part eId}
 ```
-Where `house` is ``dail``, ``seanad`` or lowercase committee name, with spaces replaced by underscores. Date is the date of debate. The eId is the internally unique (ie, unique for that date) identifier for a sub-element of the debate file.
+Where `house` is `dail, `seanad` or lowercase committee name, with spaces replaced by underscores. Date is the date of debate. The eId is the internally unique (ie, unique for that date) identifier for a sub-element of the debate file.
 
 ```
 http://oireachtas.ie/ie/ontology/debateRecord/dail/2015-07-02/dbsect_3
@@ -32,7 +35,18 @@ XML files comprise two sections, `akn:meta`, which contains metadata for the deb
 #### Metadata
 
 **Note on path element descriptions**
+
 In the following tables, element paths are denoted as `parent/child`. For brevity, only the immediate parent of an element is shown. Attributes are denoted by an `@` symbol.
+
+##### FRBR metadata
+
+Akoma Ntoso uses the FRBR ontology to describe document life cycles. For debates XML, the FRBR lifecycle comprises `FRBRWork`, `FRBRExpression` and `FRBRManifestation`. These map to the Oireachtas ontology as follows:
+
+
+| Akoma Ntoso| Oireachtas ontology| Describes|
+|----------|---------|--------|
+| FRBRWork | RDA:Work |
+
 
 |  FRBR  |  Describes  |
 |----------|---------|
