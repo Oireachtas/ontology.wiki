@@ -1,6 +1,6 @@
 ## [Debates](#debates)
 
-The Official Report of Debates of the Dáil and Seanad (or debates for short), is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and, where relevant, their mapping to the Oireachtas ontology are set out briefely below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more complete documentation.
+The Official Report of Debates of the Dáil and Seanad (or debates for short), is published as XML based on the [Akoma Ntoso](http://akomantoso.org) schema. The fields used and, where relevant, their mapping to the Oireachtas ontology are set out below; refer to the [Akoma Ntoso OASIS technical specifications](http://docs.oasis-open.org/legaldocml/akn-core/v1.0/csprd01/) for more complete documentation.
 
 
 ### Debate URIs
@@ -31,7 +31,8 @@ XML files comprise two sections, `akn:meta`, which contains metadata for the deb
 
 #### Metadata
 
-
+**Note on path element descriptions**
+In the following tables, element paths are denoted as `parent/child`. For brevity, only the immediate parent of an element is shown. Attributes are denoted by an `@` symbol.
 
 |  FRBR  |  Describes  |
 |----------|---------|
