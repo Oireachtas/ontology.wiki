@@ -222,6 +222,8 @@ A table may be the child of `debateSection`, `speech`, `rollCall` or `answer`.
 
 A division is contained in a `debateSection` element with the `name` attribute of "division". Divisions usually have a consistent format, as in the following example, although the first summary tag may precede the division `debateSection` in older debates.
 
+The information recorded in `meta/analysis/parliamentary/voting` is drawn from `<summary title="division">` `quantity` sub-nodes, the `<debateSection name="division">` `eId` contents and `<summary title="decision">` `eId` and `refersTo` attributes.
+
 Example division:
 
 ```xml
@@ -259,12 +261,20 @@ Example division:
 ```
 
 |Akoma Ntoso|Describes|
-|----------|-------|-------------|
-|
-
+|----------|-------|
+|summary/@title="division"|Summary description of division and its outcome|
+|debateSection/debateSection/@name="ta"|Lists Members voting in favour of proposal|
+|debateSection/debateSection/@name="nil"|Lists Members voting against proposal|
+|debateSection/debateSection[@name=("nil" or "ta")/p/person|Name of individual voting member|
+|person/@refersTo|Reference to `TLCPerson/@eId`|
+|summary/@title="tellers"|Tellers for the division|
+|summary/@title="decision"|Outcome of division|
+|summary[@title="decision"]/@refersTo|Reference to `TLCConcept/@eId`; one of "#carried" or "#lost"|
 
 **Issues**
 
 As can be seen in the final entity reference, it was not always possible to identify the element eId containing the question. In such cases the reference defaults to the `debateSection` containing the debate. Results were more accurate for Bill amendments and sections than for general questions.
+
+In older debates, voting Members have not been linked to TLCPerson. In such cases, `person\@refersTo` has a value of "#".
 
 ### Roll Call
