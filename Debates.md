@@ -121,6 +121,8 @@ http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2
 
 ### Voting metadata
 
+Voting metadata is taken from the [`<debateSection name="division">`](Debates-body#division) element. 
+
 | Voting | Describes |
 |------|----------|
 |analysis/parliamentary/voting|Summary information on divisions (votes)|
