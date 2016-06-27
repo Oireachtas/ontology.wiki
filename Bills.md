@@ -203,4 +203,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | oir:fourth_stage                        |
 | oir:fifth_stage                         |
 |                                         |
-| **oir:
+| **oir:BillSource**   |
+| oir:GovernmentBill |
+| oir:PrivateBill  |
+| oir:PrivateMembersBill |
