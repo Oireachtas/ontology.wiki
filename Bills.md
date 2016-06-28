@@ -162,48 +162,86 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 
 #### [Concept Schemes](#concept-schemes)
 
-| oir:BillVersions                        |
+| oir:BillVersion                        |
 |-----------------------------------------|
-| oir:as_initiated                        |
-| oir:as_a                                |
-| oir:as_b                                |
-| oir:as_c                                |
-| oir:dail_passed                         |
-| oir:seanad_passed                       |
-| oir:passed                              |
+| oir:AsInitiated                      |
+| oir:VersionA                                |
+| oir:VersionB                                |
+| oir:VersionC                                |
+| oir:VersionD                         |
 |                                         |
 | **oir:BillDelivery**                    |
-| oir:application                         |
-| oir:introduction                        |
-| oir:presentation                        |
+| oir:Application                         |
+| oir:Introduction                        |
+| oir:Presentation                        |
 |                                         |
 | **oir:BillDeliveryOutcome**               |
-| oir:report_of_examiner_of_private_bills |
-| oir:introduced                          |
-| oir:refused_introduction                |
-| oir:presented                           |
+| oir:Examiner |
+| oir:Introduced                          |
+| oir:Refused                |
+| oir:Presented                           |
 |                                         |
 | **oir:BillStatus**                        |
 | oir:CurrentBill                             |
 | oir:LapsedBill                             |
-| oir:"DefeatedBill                           |
+| oir:DefeatedBill                           |
 | oir:WithdrawnBill                           |
 | oir:RejectedAtReferendumBill              |
 | oir:SubjectToReferendumBill               |
 | oir:AwaitingSignatureBill |
-| oir:ReferredToSupremeCtBill |
-| oir:RepugnantToConstitutionBill|
-| oir:DraftBill                         |
-| oir:EnactedBill                             |
+| oir:EnactedBill                         |
 |                                         |
-| **oir:BillStage**                         |
-| oir:first_stage                         |
-| oir:second_stage                        |
-| oir:third_stage                         |
-| oir:fourth_stage                        |
-| oir:fifth_stage                         |
+| **oir:BillStage**  |
+| oir:AllStages  |
+| oir:FirstStage |
+| oir:SecondStage |
+| oir:SecondSubStages
+| oir:CommitteeStage  |
+| oir:CommitteeSubStages |
+| oir:ReportStage |
+| oir:ReportSubStages |
+| oir:FifthStage |
+|    |
+| **oir:AmendingStage**                         |
+| oir:CommitteeStage  |
+| oir:CommitteeSubStages |
+| oir:ReportStage |
+| oir:ReportSubStages |
 |                                         |
 | **oir:BillSource**   |
 | oir:GovernmentBill |
 | oir:PrivateBill  |
 | oir:PrivateMembersBill |
+|         |
+| **oir:BillEvent**  |
+| oir:BillStage  |
+| oir:LapsedBillEvent |
+| oir:BallotOrder |
+| oir:BillAmendment |
+| oir:BillAmendment2Amendment |
+| oir:BillRecommendation |
+| oir:BillRejection |
+| oir:DailAmdSeanad |
+| oir:DeemedPassed|
+| oir:DischargeOrderSecondStage |
+| oir:DischargeSecondStage |
+| oir:EarlySign |
+| oir:FinancialResolution |
+| oir:InstrCommittee |
+| oir:LapsedBillEvent |
+| oir:LeaveToWithdraw |
+| oir:OrderCommitteeStage |
+| oir:OrderReportStage |
+| oir:OrderSecondStage |
+| oir:RecommitBill |
+| oir:RefCommittee |
+| oir:RestoredBill |
+| oir:SeanadAmdDail |
+| oir:VoterInfo |
+|   |
+| **oir:BillEventOutcome** |
+| oir:Agreed |
+| oir:DeclaredCarried |
+| oir:DeclaredLost |
+| oir:NotMoved |
+| oir:Withdrawn |
