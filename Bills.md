@@ -96,7 +96,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | oir:BillEvent           | metalex:LegislativeCreation                          | An event that affects the status of a Bill (see concept scheme)                                        |
 | oir:BillStage           | oir:BillEvent                                        | The stage of a Bill (See concept schema)                                                               |
 | oir:BillStatus          |                                                      | The current status of a Bill (see concept schema)                                                      |
-| oir:amendingStage       | metalex:LegislativeModification                      | A stage (ie, committee or report) which can have as its outcome a new version (expression) of the Bill |
+| oir:AmendingStage       | metalex:LegislativeModification                      | A stage (ie, committee or report) which can have as its outcome a new version (expression) of the Bill |
 | oir:Mover               | metalex:Legislator, oir:Member, oir:Role             | A member who moves a motion, proposes a question or moves an amendment                                 |
 | metalex:Result          |                                                      | The outcome of a Bill event                                                                            |
 | oir:Amendment           | eli:LegalResource, eli:BillEvent, oir:amendingStage  | An amendment as simultaneously a document and a modifying event                                        |
