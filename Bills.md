@@ -1,8 +1,8 @@
 ## Bills
 
-1. [Bill Classes]
-2. [Bill Properties]
-3. [Concept Schemes]
+1. [Bill Classes](Bill-Classes)
+2. [Bill Properties](Bill-Properties)
+3. [Concept Schemes](Concept-Schemes)
 
 A Bill is a proposed law which, after a formal process of deliberation by the Oireachtas, may or may not eventually be enacted after being passed by the Oireachtas and signed by the President, at which stage it becomes an Act.
 
