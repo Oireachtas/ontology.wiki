@@ -1,10 +1,14 @@
-### [Bills](#bills)
+## Bills
+
+1. [Bill Classes]
+2. [Bill Properties]
+3. [Concept Schemes]
 
 A Bill is a proposed law which, after a formal process of deliberation by the Oireachtas, may or may not eventually be enacted after being passed by the Oireachtas and signed by the President, at which stage it becomes an Act.
 
 In this ontology, Bills are described as ``legislative documents`` and as ``journal events``, corresponding to the Bill as a text document and to the procedures which give a Bill its legal standing, respectively.
 
-#### [Bills as legislative documents](#bill-legislative-document)
+### Bills as legislative documents
 
 As a legislative document, a Bill is described with the [functional requirements for bibliographic records (FRBR)](http://www.loc.gov/cds/downloads/FRBR.PDF) entity-relationship model used by both CEN-Metalex and ELI. In this model, a Bill is created as an individual intellectual work  (``eli:LegislativeResource``) and expressed as a series of versions during its lifecycle (``eli:LegalExpression``) which are manifested in a physical form, such as a PDF or XML file (``eli:Format``).
 
@@ -13,7 +17,7 @@ The Bill as legislative document is also associated with certain metadata about 
 ![Bill diagram](https://github.com/Oireachtas/ontology/blob/master/bills/Bills.jpg)
 
 
-##### [Bill document URI patterns](#bill-doc-uris)
+#### Bill document URI patterns
 
 URIs for Bills as legislative documents have the following pattern:
 
@@ -39,9 +43,9 @@ The following table provides example uses of the pattern:
 
 
 
-#### [Bills as journal events](#bill-journal-event)
+### Bills as journal events
 
-##### [Bill event URIs](#bill-event-uris)
+### Bill event URIs
 
 The URI pattern for Bill events is as follows:
 
