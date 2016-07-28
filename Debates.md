@@ -111,6 +111,13 @@ Where {lang} is language used to transcribe the debate in a three letter code co
 | eng | English |
 | gle | Irish |
 
+Where the Dáil debate is delivered separately from written answers, this is indicated by FRBRExpression as follows (this only occurs in the Dáil):
+
+```
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/mul/writtens
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/mul/debate
+```
+
 
 FRBRManifestation IRIs extend FRBRExpression IRIs by the addition of the relevant file format.
 
