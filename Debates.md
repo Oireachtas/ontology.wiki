@@ -69,18 +69,26 @@ For `FRBRWork/FRBRuri/@value`:
 http://oireachtas.ie/akn/ie/ontology/debateRecord/{house}/{date}
 http://oireachtas.ie/akn/ie/ontology/debateRecord/committee_of_public_accounts/2014-03-03
 ```
+Or, for the Dáil, where written answers are stored separately to the oral debate:
+
+```
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/writtens
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/debate
+```
+
+In this case, the values ``writtens`` and ``debate`` are recorded as a FRBRname/@value attribute
 
 For `FRBRWork/FRBRthis/@value`
 
 ```
 http://oireachtas.ie/akn/ie/ontology/debateRecord/{house}/{date}/{main or optional sub-part eId}
-http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/dbsect_3
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/debate/dbsect_3
 ```
 
 Where `house` is `dail`, `seanad` or lowercase committee name, with spaces replaced by underscores. Date is the date of debate. The eId is the internally unique (ie, unique for that date) identifier for a sub-element of the debate file. If the entire document is being retrieved, rather than a sub-component, it is identified as `main`, eg:
 
 ```
-http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/main
+http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/writtens/main
 ```
 
 
@@ -111,12 +119,7 @@ Where {lang} is language used to transcribe the debate in a three letter code co
 | eng | English |
 | gle | Irish |
 
-Where the Dáil debate is delivered separately from written answers, this is indicated by FRBRExpression as follows (this only occurs in the Dáil):
 
-```
-http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/mul/writtens
-http://oireachtas.ie/akn/ie/ontology/debateRecord/dail/2015-07-02/mul/debate
-```
 
 
 FRBRManifestation IRIs extend FRBRExpression IRIs by the addition of the relevant file format.
