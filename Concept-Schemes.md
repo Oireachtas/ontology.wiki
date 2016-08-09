@@ -24,7 +24,7 @@
 | oir:LapsedBill                             |
 | oir:DefeatedBill                           |
 | oir:WithdrawnBill                           |
-| oir:RejectedAtReferendumBill              |
+| oir:InvalidBill              |
 | oir:SubjectToReferendumBill               |
 | oir:AwaitingSignatureBill |
 | oir:EnactedBill                         |
