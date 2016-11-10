@@ -82,7 +82,9 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | Statement for Information of Voters: Motion               | ie/oireachtas/bill/2015/44/dail/motion/ref_info         |
 | Referendum (Ballot Paper) Order 1998: Motion              | ie/oireachtas/bill/2015/44/dail/motion/ref_ballot       |
 | Motion to Recommit           | ie/oireachtas/bill/2015/44/dail/motion/recommit         |
-| Restoration of Bill                                       | ie/oireachtas/bill/2015/44/dail/motion/restore          |
+| Restoration of Bill                                       | ie/oireachtas/bill/2015/44/restored          |
+| Lapsed Bill                                       | ie/oireachtas/bill/2015/44/lapsed          |
+| Withdrawn Bill                                       | ie/oireachtas/bill/2015/44/withdrawn |
 | Bill amendment                                            | ie/oireachtas/bill/2015/44/dail/3/amd_1                 |
 | Bill recommendation (Seanad)                              | ie/oireachtas/bill/2015/44/seanad/3/rec_1               |
 | Bill amendment to amendment                               | ie/oireachtas/bill/2015/44/dail/3/amd_1_1               |
