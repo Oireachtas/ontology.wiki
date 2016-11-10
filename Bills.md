@@ -68,6 +68,7 @@ The following table lists the label and skos:conceptScheme vocabulary for Bill i
 | Report and Final Stages                                   | ie/oireachtas/bill/2015/44/dail/4_sub                   |
 | Order for Report Stage                                    | ie/oireachtas/bill/2015/44/dail/2_ord                   |
 | Fifth Stage                                               | ie/oireachtas/bill/2015/44/dail/5                       |
+| Enactment (signed by President)                           | ie/oireachtas/bill/2015/44/enacted                       |
 | Financial Resolution(s)                                   | ie/oireachtas/bill/2015/44/dail/motion/finance_res      |
 | Leave to Withdraw   | ie/oireachtas/bill/2015/44/dail/motion/withdrawn       |
 | Leave to Introduce                                        | ie/oireachtas/bill/2015/44/dail/motion/introduce      |
